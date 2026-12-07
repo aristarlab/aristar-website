@@ -116,7 +116,8 @@ The information described below is sent by the advertising, purchase and analyti
       <li>App instance ID — a random ID created for each installation of the app. It does not contain your name, but it points to the app on your device.</li>
       <li>Device model, operating system version, app version, language</li>
       <li>Approximate location (country or city level), estimated by Google from your IP address. The app does not use your device's location permission.</li>
-      <li>Automatic events: first open, session start, time in the app, screen views, app and OS updates</li>
+      <li>Automatic events: first open, session start, time in the app, screen views (including ad screens), app and OS updates</li>
+      <li>Automatic ad events, logged by the ads SDK in the app (<code>ad_query</code>, <code>ad_impression</code>, <code>ad_exposure</code>, <code>adunit_exposure</code>): that an ad was requested or shown and for how long, with an event number and screen information. Which of these are sent can depend on the device and operating system.</li>
       <li>Automatic purchase event (<code>in_app_purchase</code>) when you buy "Remove Ads": product ID, product name, price, currency, quantity</li>
       <li>Game events we define (for example, a run starting or ending, tutorial steps). These contain only IDs, counts and yes/no values — no name, email or free text.</li>
     </ul>
@@ -245,7 +246,8 @@ You can withdraw consent at any time with the choices in section 6.</p>
       <li>앱 인스턴스 ID — 앱을 설치할 때마다 새로 생기는 무작위 ID입니다. 이름은 들어 있지 않지만 기기에 설치된 앱을 가리킵니다.</li>
       <li>기기 모델, 운영체제 버전, 앱 버전, 언어</li>
       <li>대략적인 위치(나라·도시 수준) — Google이 IP 주소로 추정합니다. 앱은 기기의 위치 권한을 쓰지 않습니다.</li>
-      <li>자동 이벤트: 첫 실행, 세션 시작, 앱 사용 시간, 화면 보기, 앱·운영체제 업데이트</li>
+      <li>자동 이벤트: 첫 실행, 세션 시작, 앱 사용 시간, 화면 보기(광고 화면 포함), 앱·운영체제 업데이트</li>
+      <li>앱 안 광고 SDK가 자동으로 남기는 광고 이벤트(<code>ad_query</code>, <code>ad_impression</code>, <code>ad_exposure</code>, <code>adunit_exposure</code>): 광고를 요청했거나 화면에 보였다는 사실과 보인 시간, 이벤트 번호, 화면 정보. 기기·운영체제에 따라 보내는 이벤트가 다를 수 있습니다.</li>
       <li>"광고 제거"를 살 때 자동으로 생기는 구매 이벤트(<code>in_app_purchase</code>): 상품 ID, 상품 이름, 가격, 통화, 수량</li>
       <li>저희가 정한 게임 이벤트(예: 판 시작·끝, 튜토리얼 단계). ID·수·예/아니요 값만 담고, 이름·이메일·자유 입력 글은 담지 않습니다.</li>
     </ul>
