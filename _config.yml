@@ -3,8 +3,10 @@
 # Pages는 레포 루트 전체를 서빙한다. 내부 문서·운영 규칙·프로토타입이
 # aristar.io에 그대로 노출되던 문제를 막는다.
 #
-# 공개되는 것은 아래 5개뿐이다:
+# 공개되는 것은 아래 7개뿐이다:
 #   index.html  privacy.html  terms.html  app-ads.txt  CNAME
+#   starlane-tetherwing-privacy.html  starlane-tetherwing-support.html
+#     (게임 Starlane Tetherwing 방침·지원. 확장자 없는 주소로도 열린다)
 #
 # 새 디렉터리를 추가할 때 공개 대상이 아니면 반드시 이 목록에 넣는다.
 # 확인 방법: 배포 후 `curl -o /dev/null -w "%{http_code}" https://aristar.io/<경로>`
