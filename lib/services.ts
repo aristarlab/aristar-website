@@ -14,10 +14,10 @@ export type Service = {
 export const services: Service[] = [
   {
     slug: "esay-memory-eng",
-    name: "esay memory eng",
-    stage: "출시 준비 중",
+    name: "쉬운암기",
+    stage: "출시됨",
     summary:
-      "내 기억 곡선에 맞춰 주는 영어 단어 앱. 잊어버릴 때쯤 다시 보여줍니다.",
+      "내 교재의 단어로 단어장을 만들고, 틀린 단어만 모아 다시 외우는 영어 단어 앱입니다.",
   },
   {
     slug: "content-automation",
