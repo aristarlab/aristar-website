@@ -1,109 +1,122 @@
+import { apps } from "@/lib/apps";
 import { company } from "@/lib/company";
-import { services } from "@/lib/services";
-import SiteHeader from "@/components/SiteHeader";
+import AppIcon from "@/components/AppIcon";
+import AppScreens from "@/components/AppScreens";
+import PhoneShot from "@/components/PhoneShot";
 import SiteFooter from "@/components/SiteFooter";
+import SiteHeader from "@/components/SiteHeader";
+import SiteTabs from "@/components/SiteTabs";
 
 export default function Home() {
   return (
     <>
-      <div className="wrap">
-        <SiteHeader />
-
-        <section id="top" className="statement">
-          <h1>
-            시끄러운 일상을 위한
-            <br />
-            조용한 소프트웨어
-          </h1>
-          <p className="lede">
-            서울에서 모바일 앱과 자동화 제품을 만듭니다. 언어, 학습, 자동화가
-            만나는 지점에서 일합니다.
-          </p>
-          <div className="jump">
-            {services.map((service) => (
-              <a key={service.slug} href={`#${service.slug}`}>
-                {service.name}
+      <SiteHeader />
+      <main>
+        <section className="hero wrap" id="top">
+          <div className="hero-t">
+            <h1>
+              해 보고 싶은 것을
+              <br />
+              만드는 회사
+            </h1>
+            <p>
+              {company.legalName}은 게임, 앱, 다양한 콘텐츠를 만들고 실험하는
+              회사입니다.
+            </p>
+          </div>
+          <div className="doors">
+            {apps.map((app) => (
+              <a className={`door ${app.theme}`} href={`#${app.id}`} key={app.id}>
+                <span>
+                  <AppIcon src={app.icon} />
+                  <b>{app.name}</b>
+                  <span>{app.tagline}</span>
+                </span>
+                <PhoneShot shot={app.hero} lazy={false} />
               </a>
             ))}
           </div>
         </section>
-      </div>
 
-      <main className="wrap">
-        <div className="index">
-          {services.map((service) => (
-            <article className="row" id={service.slug} key={service.slug}>
-              <p className="status">{service.stage}</p>
-              <div>
-                <h2>{service.name}</h2>
-                <p className="desc">{service.summary}</p>
-                <a className="more" href={`/${service.slug}`}>
-                  자세히 보기
-                </a>
-
-                {service.slug === "esay-memory-eng" && (
-                  <div className="card" aria-hidden="true">
-                    <p className="w">ephemeral</p>
-                    <p className="m">아주 잠깐 머무는, 덧없는</p>
-                    <p className="pick">
-                      <span>다시 볼게요</span>
-                      <span className="on">기억났어요</span>
-                    </p>
+        {apps.map((app) => (
+          <section className={`app ${app.theme}`} id={app.id} key={app.id}>
+            <div className="wrap">
+              <div className="intro">
+                <div>
+                  <div className="id">
+                    <AppIcon src={app.icon} />
+                    <div>
+                      <h2>{app.name}</h2>
+                      <p>{app.status}</p>
+                    </div>
                   </div>
-                )}
-
-                {service.steps && (
-                  <ol className="steps">
-                    {service.steps.map((step) => (
-                      <li key={step}>{step}</li>
-                    ))}
-                  </ol>
-                )}
-
-                {service.loopNote && (
-                  <p className="loop">{service.loopNote}</p>
-                )}
+                  <p className="lead">{app.lead}</p>
+                </div>
+                <p className="get">
+                  {app.actions.map((action) => (
+                    <a className="btn" href={action.href} key={action.href}>
+                      {action.label}
+                    </a>
+                  ))}
+                </p>
               </div>
-            </article>
-          ))}
-        </div>
+              <AppScreens app={app} />
+              <div className="facts">
+                <ul>
+                  {app.facts.map((fact) => (
+                    <li key={fact}>{fact}</li>
+                  ))}
+                </ul>
+                <span className="links">
+                  {app.detailHref && (
+                    <a className="link" href={app.detailHref}>
+                      자세히 보기
+                    </a>
+                  )}
+                  <a className="link" href={app.privacy.href}>
+                    {app.privacy.label}
+                  </a>
+                </span>
+              </div>
+            </div>
+          </section>
+        ))}
 
-        <section className="about" id="about">
-          <p>사용자의 주의와 시간을 존중하는 소프트웨어를 만듭니다.</p>
-          <dl className="facts">
+        <section className="company" id="contact">
+          <div className="wrap">
             <div>
-              <dt>설립</dt>
-              <dd>{company.foundedAt}</dd>
+              <h2>
+                보내주신 메시지는
+                <br />
+                모두 읽고 있습니다
+              </h2>
+              <a className="btn" href={`mailto:${company.email}`}>
+                {company.email}
+              </a>
             </div>
-            <div>
-              <dt>위치</dt>
-              <dd>{company.region}</dd>
-            </div>
-            <div>
-              <dt>분야</dt>
-              <dd>모바일 · 자동화</dd>
-            </div>
-            <div>
-              <dt>사업자등록번호</dt>
-              <dd>{company.registrationNumber}</dd>
-            </div>
-          </dl>
+            <dl>
+              <div>
+                <dt>주소</dt>
+                <dd>{company.address}</dd>
+              </div>
+              <div>
+                <dt>운영시간</dt>
+                <dd>{company.businessHours}</dd>
+              </div>
+              <div>
+                <dt>설립</dt>
+                <dd>{company.foundedAt}</dd>
+              </div>
+              <div>
+                <dt>사업자등록번호</dt>
+                <dd>{company.registrationNumber}</dd>
+              </div>
+            </dl>
+          </div>
         </section>
-
-        <section className="contact" id="contact">
-          <h2>보내주신 메시지는 모두 읽고 있습니다.</h2>
-          <a className="mail" href={`mailto:${company.email}`}>
-            {company.email}
-          </a>
-          <p className="hours">
-            {company.address}
-            <br />
-            {company.businessHours}
-          </p>
-        </section>
-
-        <SiteFooter />
       </main>
+      <SiteFooter />
+      <SiteTabs />
     </>
   );
 }

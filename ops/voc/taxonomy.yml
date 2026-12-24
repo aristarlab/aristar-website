@@ -14,10 +14,10 @@ subject_tag:
 businesses:
   - slug: esay-memory-eng
     label: 사업/esay-memory-eng
-    name: esay memory eng
-    stage: 출시 준비 중
+    name: 쉬운암기
+    stage: 출시됨
     owner_division: IT
-    keywords: [단어, 암기, 영어, 복습, 단어장, vocabulary, 학습, 플래시카드, 앱 설치, 안드로이드, 플레이스토어]
+    keywords: [쉬운암기, 단어, 암기, 영어, 복습, 단어장, vocabulary, 학습, 플래시카드, 앱 설치, 안드로이드, 플레이스토어]
 
   - slug: content-automation
     label: 사업/content-automation

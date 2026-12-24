@@ -3,6 +3,7 @@ import { company } from "@/lib/company";
 import { getService } from "@/lib/services";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import SiteTabs from "@/components/SiteTabs";
 
 const SLUG = "algo-trading";
 
@@ -42,10 +43,9 @@ export default function AlgoTradingPage() {
 
   return (
     <>
+      <SiteHeader basePath="/" />
       <div className="wrap">
-        <SiteHeader basePath="/" contactHref="#contact" />
-
-        <section className="statement">
+        <section className="statement" id="top">
           <h1>{name}</h1>
           <p className="lede">MetaTrader 5 기반의 리서치 중심 시스템 전략</p>
           <p className="status">{stage}</p>
@@ -92,7 +92,7 @@ export default function AlgoTradingPage() {
         <section className="contact" id="contact">
           <h2>궁금한 점이 있으신가요?</h2>
           <a
-            className="mail"
+            className="btn"
             href="mailto:support@aristar.io?subject=%5Balgo-trading%5D%20%EB%AC%B8%EC%9D%98"
           >
             {company.email}
@@ -103,9 +103,9 @@ export default function AlgoTradingPage() {
             {company.businessHours}
           </p>
         </section>
-
-        <SiteFooter />
       </main>
+      <SiteFooter />
+      <SiteTabs basePath="/" />
     </>
   );
 }

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { company } from "@/lib/company";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AristarLab — 시끄러운 일상을 위한 조용한 소프트웨어",
+  title: "AristarLab — 해 보고 싶은 것을 만드는 회사",
   description:
-    "AristarLab은 서울의 소프트웨어 스튜디오로, 지능형 모바일 앱과 자동화 시스템을 만듭니다.",
+    "AristarLab은 게임, 앱, 다양한 콘텐츠를 만들고 실험하는 회사입니다. 영어 단어 앱 쉬운암기와 모바일 게임 Starlane Tetherwing을 만듭니다.",
   metadataBase: new URL(`https://${company.domain}`),
   alternates: {
     canonical: "/",
@@ -13,18 +14,22 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `https://${company.domain}/`,
-    title: "AristarLab — 시끄러운 일상을 위한 조용한 소프트웨어",
+    title: "AristarLab — 해 보고 싶은 것을 만드는 회사",
     description:
-      "서울에서 모바일 앱과 자동화 제품을 만듭니다. 언어, 학습, 자동화가 만나는 지점에서 일합니다.",
+      "AristarLab은 게임, 앱, 다양한 콘텐츠를 만들고 실험하는 회사입니다.",
     locale: "ko_KR",
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // CSP nonce는 요청마다 달라야 하므로 모든 페이지를 요청 시점에 렌더링한다(middleware.ts).
+  // 지우면 페이지가 빌드 때 고정돼 nonce가 빠지고 화면이 빈다.
+  await connection();
+
   return (
     <html lang="ko">
       <head>
@@ -35,7 +40,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap"
           rel="stylesheet"
         />
       </head>

@@ -20,7 +20,7 @@ paths:
 
 ## 보안 헤더 (Next.js 전환 시 필수)
 
-`Content-Security-Policy`(인라인 스크립트 금지, `fonts.googleapis.com`·`fonts.gstatic.com` 허용), `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: DENY`.
+`Content-Security-Policy`(인라인 스크립트는 요청별 nonce가 붙은 것만 허용하고 `script-src`에 `'unsafe-inline'`은 쓰지 않는다. 페이지는 `middleware.ts`, 정적 파일은 `next.config.ts`가 붙인다. `fonts.googleapis.com`·`fonts.gstatic.com` 허용), `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: DENY`.
 
 ## 클라우드
 

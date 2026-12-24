@@ -13,7 +13,7 @@
 
 | 슬러그 | 이름 | 단계 | 소개 URL |
 |---|---|---|---|
-| `esay-memory-eng` | esay memory eng (영어 단어 앱) | 출시 준비 중 | `/esay-memory-eng` |
+| `esay-memory-eng` | 쉬운암기 (영어 단어 앱) | 출시됨 | `/esay-memory-eng` |
 | `content-automation` | 콘텐츠 자동화 | 사내 운영 | `/content-automation` |
 | `algo-trading` | 알고리즘 트레이딩 (MT5) | 연구 개발 | `/algo-trading` |
 

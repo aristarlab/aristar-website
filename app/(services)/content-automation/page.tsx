@@ -3,6 +3,7 @@ import { company } from "@/lib/company";
 import { getService } from "@/lib/services";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import SiteTabs from "@/components/SiteTabs";
 
 const SLUG = "content-automation";
 
@@ -42,10 +43,9 @@ export default function ContentAutomationPage() {
 
   return (
     <>
+      <SiteHeader basePath="/" />
       <div className="wrap">
-        <SiteHeader basePath="/" contactHref="#contact" />
-
-        <section className="statement">
+        <section className="statement" id="top">
           <h1>{name}</h1>
           <p className="lede">영상 콘텐츠를 대규모로 제작하는 멀티 에이전트 파이프라인</p>
           <p className="status">{stage}</p>
@@ -89,7 +89,7 @@ export default function ContentAutomationPage() {
         <section className="contact" id="contact">
           <h2>궁금한 점이 있으신가요?</h2>
           <a
-            className="mail"
+            className="btn"
             href="mailto:support@aristar.io?subject=%5Bcontent-automation%5D%20%EB%AC%B8%EC%9D%98"
           >
             {company.email}
@@ -100,9 +100,9 @@ export default function ContentAutomationPage() {
             {company.businessHours}
           </p>
         </section>
-
-        <SiteFooter />
       </main>
+      <SiteFooter />
+      <SiteTabs basePath="/" />
     </>
   );
 }
