@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { company } from "@/lib/company";
 import "./globals.css";
 
@@ -20,11 +21,15 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // CSP nonce는 요청마다 달라야 하므로 모든 페이지를 요청 시점에 렌더링한다(middleware.ts).
+  // 지우면 페이지가 빌드 때 고정돼 nonce가 빠지고 화면이 빈다.
+  await connection();
+
   return (
     <html lang="ko">
       <head>
