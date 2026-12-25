@@ -38,6 +38,7 @@ exclude:
   - package-lock.json
   - tsconfig.json
   - next.config.ts
+  - middleware.ts
   - next-env.d.ts
   - eslint.config.mjs
   - amplify.yml
