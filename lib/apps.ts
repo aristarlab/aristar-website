@@ -78,7 +78,7 @@ export const wordApp: AppIntro = {
     },
   ],
   facts: ["가입 없이 시작", "학습 기록은 기기에만 저장"],
-  privacy: { label: "개인정보 처리방침", href: "/privacy.html" },
+  privacy: { label: "개인정보 처리방침", href: "/esay-memory-eng-privacy" },
   detailHref: "/esay-memory-eng",
 };
 

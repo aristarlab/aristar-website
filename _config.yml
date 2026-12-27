@@ -7,6 +7,7 @@
 #   index.html  privacy.html  terms.html  app-ads.txt  CNAME
 #   starlane-tetherwing-privacy.html  starlane-tetherwing-support.html
 #     (게임 Starlane Tetherwing 방침·지원. 확장자 없는 주소로도 열린다)
+#   esay-memory-eng-privacy.html (쉬운암기 앱 전용 개인정보처리방침)
 #
 # 새 디렉터리를 추가할 때 공개 대상이 아니면 반드시 이 목록에 넣는다.
 # 확인 방법: 배포 후 `curl -o /dev/null -w "%{http_code}" https://aristar.io/<경로>`
