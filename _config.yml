@@ -44,3 +44,5 @@ exclude:
   - next-env.d.ts
   - eslint.config.mjs
   - amplify.yml
+  - amplify.jsonc
+  - .amplify/
