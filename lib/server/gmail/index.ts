@@ -125,12 +125,16 @@ function toMail(
  */
 const RECENT_MS = 60_000;
 let recent: Promise<Source<Mail[]>> | null = null;
+let recentUntil = 0;
 
 /** support@ 앞으로 온 최근 메일. 최대 1분 전 목록이다. */
 export function listMail(): Promise<Source<Mail[]>> {
-  if (recent) return recent;
+  // 서버가 요청 사이에 멈추면 타이머가 늦게 돈다. 만료는 시각으로 정하고,
+  // 타이머는 서버가 도는 동안 메일 내용을 메모리에서 일찍 지우는 데만 쓴다.
+  if (recent && Date.now() < recentUntil) return recent;
   const value = fetchMail();
   recent = value;
+  recentUntil = Date.now() + RECENT_MS;
   // 상태를 바꾸면 recent가 새 값으로 바뀌므로, 비울 때는 무엇이 들어 있든 비운다.
   const drop = () => {
     recent = null;

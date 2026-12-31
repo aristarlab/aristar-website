@@ -1,0 +1,15 @@
+{
+  // 새 AWS Amplify(도쿄 리전) 빌드 설정. 리전과 환경변수는 이 파일이 아니라 콘솔에서 정한다.
+  // 비밀값을 여기에 쓰지 않는다. 이 저장소는 공개다.
+  "name": "aristar-admin",
+  "deploy": {
+    "install": "npm ci",
+    // 빌드에는 운영 비밀값이 전달될 수 있다. package-lock.json이 고정한 도구만 쓰고 새로 내려받지 않는다.
+    "build": "npx --no adapter-nextjs",
+    "output_directory": ".amplify"
+  },
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}

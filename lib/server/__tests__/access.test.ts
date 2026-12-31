@@ -53,7 +53,29 @@ test("관리자 응답은 캐시와 색인을 막고 공개 페이지는 그대�
   assert.equal(admin.headers.get("x-middleware-next"), "1");
   assert.match(admin.headers.get("cache-control") ?? "", /no-store/);
   assert.match(admin.headers.get("x-robots-tag") ?? "", /noindex/);
-  assert.equal((await visit("/")).headers.get("x-robots-tag"), null);
+  assert.equal((await visit("/")).headers.get("cache-control"), null);
+});
+
+test("공개 페이지는 aristar.io에서만 검색에 나온다", async () => {
+  const robots = async (path: string, headers: Record<string, string>) =>
+    (await middleware(new NextRequest(`http://localhost:3000${path}`, { headers }))).headers.get(
+      "x-robots-tag",
+    );
+  for (const path of ["/", "/privacy.html", "/starlane-tetherwing-privacy"]) {
+    assert.equal(await robots(path, { host: "aristar.io" }), null, path);
+    assert.equal(await robots(path, { host: "internal", "x-forwarded-host": "www.aristar.io" }), null, path);
+    for (const host of ["admin.aristar.io", "main.example.test", "aristar.io.example.test"])
+      assert.match((await robots(path, { host })) ?? "", /noindex/, `${host}${path}`);
+    assert.match((await robots(path, {})) ?? "", /noindex/, path);
+  }
+  // 관리자 화면은 주소와 상관없이 막는다.
+  assert.match((await robots("/admin/login", { host: "aristar.io" })) ?? "", /noindex/);
+});
+
+test("정적 문서에는 CSP를 붙이지 않는다", async () => {
+  for (const path of ["/privacy.html", "/terms.html", "/starlane-tetherwing-support.html"])
+    assert.equal((await visit(path)).headers.get("content-security-policy"), null, path);
+  assert.match((await visit("/")).headers.get("content-security-policy") ?? "", /nonce-/);
 });
 
 test("위조·만료·다른 용도의 세션은 거부한다", async () => {

@@ -310,7 +310,7 @@ test("메일 목록은 1분 동안 다시 쓰고, 한도 초과는 권한 오류
     delete process.env.GMAIL_CLIENT_SECRET;
     delete process.env.GMAIL_REFRESH_TOKEN;
   });
-  t.mock.timers.enable({ apis: ["setTimeout"] });
+  t.mock.timers.enable({ apis: ["setTimeout", "Date"] });
   t.mock.method(console, "error", () => {});
   const id = "bbbbbbbbbbbbbbbb";
   let lists = 0;
@@ -349,5 +349,10 @@ test("메일 목록은 1분 동안 다시 쓰고, 한도 초과는 권한 오류
   limited = false;
   assert.equal(await statusOf(), "상태/신규");
   assert.equal(lists, 2);
+
+  // 서버가 멈춰 타이머가 돌지 않아도 1분이 지나면 새로 읽는다.
+  t.mock.timers.setTime(Date.now() + 60_000);
+  await statusOf();
+  assert.equal(lists, 3);
   t.mock.timers.tick(60_000);
 });
