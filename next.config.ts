@@ -23,7 +23,7 @@ const gamePages = [
 ];
 
 // 이 두 페이지는 인라인 <style>만 쓰고 스크립트·폰트·이미지가 없다. 사이트 공통 CSP는
-// 인라인 스타일을 막으므로 이 경로만 middleware.ts에서 빼고 더 좁은 CSP를 쓴다.
+// 인라인 스타일을 막으므로 middleware.ts는 이 경로에 CSP를 붙이지 않고 여기서 더 좁은 CSP를 쓴다.
 const gamePageCsp = [
   "default-src 'none'",
   "style-src 'unsafe-inline'",
