@@ -9,13 +9,14 @@
 - 대표 메일: support@aristar.io · 도메인: aristar.io (DNS: 가비아)
 - 위 값 변경은 CEO 승인 사항. 변경 시 `docs/decisions/`에 기록한다.
 
-## 사업 (3개 — 슬러그는 URL·메일 라벨·문서에서 동일하게 사용)
+## 사업 (4개 — 슬러그는 URL·메일 라벨·문서에서 동일하게 사용)
 
 | 슬러그 | 이름 | 단계 | 소개 URL |
 |---|---|---|---|
 | `esay-memory-eng` | 쉬운암기 (영어 단어 앱) | 출시됨 | `/esay-memory-eng` |
 | `content-automation` | 콘텐츠 자동화 | 사내 운영 | `/content-automation` |
 | `algo-trading` | 알고리즘 트레이딩 (MT5) | 연구 개발 | `/algo-trading` |
+| `starlane-tetherwing` | Starlane Tetherwing (모바일 게임) | 소프트 론칭 | 없음 |
 
 서비스 소개 페이지 URL 규칙은 `/<슬러그>` 단일 세그먼트다. 신규 사업 추가는 `/service-page` 스킬로 진행한다.
 
