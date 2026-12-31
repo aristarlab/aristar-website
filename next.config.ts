@@ -46,6 +46,11 @@ const legalPageCsp = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  // 관리자 페이지가 실행 중에 읽는 메일 분류 규칙을 서버 묶음에 넣는다.
+  outputFileTracingIncludes: {
+    "/admin/**": ["./ops/voc/taxonomy.yml"],
+    "/api/admin/**": ["./ops/voc/taxonomy.yml"],
+  },
   async headers() {
     return [
       {

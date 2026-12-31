@@ -36,6 +36,14 @@ export const services: Service[] = [
     steps: ["전략 설계", "백테스트", "검증"],
     loopNote: "검증 결과를 설계로 되돌려 반복합니다.",
   },
+  {
+    // 소개 페이지(/starlane-tetherwing)는 아직 없다.
+    slug: "starlane-tetherwing",
+    name: "Starlane Tetherwing",
+    stage: "소프트 론칭",
+    summary:
+      "적을 기절시켜 견인하면 내 편대의 윙맨이 되는 슈팅 게임입니다.",
+  },
 ];
 
 export function getService(slug: string): Service | undefined {
