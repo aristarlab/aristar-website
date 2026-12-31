@@ -15,8 +15,11 @@ Google Workspace(support@aristar.io) + Gmail API. 분류는 **Gmail 라벨**로 
 사업/esay-memory-eng
 사업/content-automation
 사업/algo-trading
+사업/starlane-tetherwing
 사업/미분류            ← 사업 식별 불가. 사람이 확인한다.
 유형/문의  유형/버그  유형/환불  유형/제안  유형/제휴  유형/채용  유형/법무  유형/스팸
+유형/심사              ← 앱 심사 결과·빌드 문제 안내. IT본부가 확인한다.
+유형/알림              ← 서비스 자동 메일. 발신처로만 정한다. 응답 대상이 아니다.
 상태/신규  상태/대응중  상태/대기  상태/완료
 ```
 

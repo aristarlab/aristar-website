@@ -10,6 +10,8 @@ CLAUDE.local.md
 *.pem
 *credentials*
 service-account*.json
+*.p8
+client_secret*.json
 
 # 고객 메일 원본 (절대 커밋 금지 — 디렉터리 자리만 유지)
 ops/voc/inbox/*
