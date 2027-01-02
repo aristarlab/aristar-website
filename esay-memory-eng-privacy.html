@@ -14,6 +14,8 @@
     code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
     .meta { color: #666; font-size: 0.9em; }
     ul { padding-left: 20px; }
+    .wide { overflow-x: auto; }
+    .wide table { min-width: 720px; }
   </style>
 </head>
 <body>
@@ -21,7 +23,7 @@
   <p class="meta">앱 이름: 쉬운암기 (Easy Memory English)<br>
   운영자: AristarLab (<a href="mailto:support@aristar.io">support@aristar.io</a>) — 운영자의 성명·주소는 요청하시면 알려 드립니다.<br>
   시행일: 2027-01-05<br>
-  최종 수정일: 2027-01-01</p>
+  최종 수정일: 2027-01-02</p>
 
   <p>본 개인정보처리방침은 <strong>쉬운암기(Easy Memory English)</strong>(이하 "앱")가 이용자의 개인정보를 어떻게 수집·이용·보관·보호하는지 설명합니다. 본 앱은 단어 암기(학습 언어: 영어·일본어·중국어)를 돕는 학습 도구이며, 이용자의 개인정보를 최소한으로만 처리합니다.</p>
 
@@ -131,20 +133,24 @@
 
   <h2>7. 개인정보의 국외 이전, 처리 위탁 및 외부 전송</h2>
   <p>본 앱을 이용할 때 아래와 같이 정보가 외부 사업자에게 전송되며, 국외에 있는 서버에서 처리될 수 있습니다.</p>
-  <table>
+  <div class="wide" role="region" aria-label="외부 전송 표" tabindex="0"><table>
     <tr><th>받는 곳</th><th>항목</th><th>목적</th><th>국가</th><th>시기·방법 / 보유 기간</th></tr>
     <tr><td>Google LLC (Firebase Analytics, 처리 위탁)</td><td>3-3의 항목</td><td>서비스 개선, 이용 통계 분석</td><td>미국 등</td><td>앱 이용 시 네트워크 전송 / 14개월</td></tr>
     <tr><td>Google LLC (AdMob, 광고 SDK가 수집)</td><td>3-1의 항목</td><td>광고 제공·측정, 분석, 부정 이용 방지</td><td>미국 등</td><td>앱 이용 시 네트워크 전송 / Google 정책에 따름</td></tr>
     <tr><td>Google LLC (ML Kit)</td><td>3-4의 진단·이용 정보 (사진·인식한 글자 제외)</td><td>진단, 이용 분석</td><td>미국 등</td><td>문자인식 기능 이용 시 네트워크 전송 / Google 정책에 따름</td></tr>
     <tr><td>dictionaryapi.dev (사전 서비스)</td><td>영어 단어·짧은 구, IP 주소</td><td>발음기호 조회</td><td>국외일 수 있음</td><td>발음 조회 시 네트워크 전송 / 해당 서비스의 운영 방식에 따름</td></tr>
     <tr><td>Google LLC (Google Forms, 처리 위탁)</td><td>3-5의 설문 항목과 응답</td><td>문의 응대, 앱 개선</td><td>미국 등</td><td>이용자가 설문을 제출할 때 / 문의 처리 후 1년</td></tr>
-    <tr><td>이메일 서비스 사업자</td><td>이메일 주소, 작성 내용, 앱 버전·OS 정보</td><td>문의 응대</td><td>국외일 수 있음</td><td>이용자가 메일을 보낼 때 / 문의 처리 후 1년</td></tr>
+    <tr><td>Cloudflare, Inc. (메일 전달, 처리 위탁)</td><td>보낸 사람 이름, 3-5의 이메일 항목(이메일 주소, 작성 내용, 앱 버전·OS 정보)</td><td>문의 메일을 운영자 메일함으로 전달</td><td>미국 등</td><td>이용자가 메일을 보낼 때 네트워크 전송 / Cloudflare 정책에 따름</td></tr>
+    <tr><td>Google LLC (Gmail, 처리 위탁)</td><td>보낸 사람 이름, 3-5의 이메일 항목(이메일 주소, 작성 내용, 앱 버전·OS 정보)</td><td>문의 메일 보관과 응대</td><td>미국 등</td><td>메일이 전달될 때 네트워크 전송 / 문의 처리 후 1년</td></tr>
+    <tr><td>Amazon Web Services (문의 관리 서버, 처리 위탁)</td><td>보낸 사람 이름, 3-5의 이메일 항목(이메일 주소, 작성 내용, 앱 버전·OS 정보)</td><td>운영자가 문의를 확인하고 처리 상태를 관리</td><td>호주</td><td>운영자가 문의를 조회할 때 네트워크 전송 / 조회하는 동안 일시적으로 처리하며 파일이나 데이터베이스에 저장하지 않음</td></tr>
     <tr><td>Apple 또는 Google (새 버전 확인)</td><td>3-7의 항목</td><td>새 버전 안내</td><td>국외일 수 있음</td><td>홈 화면에서 확인할 때 / 각 사의 정책에 따름</td></tr>
-  </table>
+  </table></div>
   <ul>
-    <li><strong>이전 근거</strong>: Firebase Analytics와 Google Forms의 국외 처리는 서비스 제공을 위한 처리 위탁·보관으로, 본 방침에 공개하여 알립니다(개인정보 보호법 제28조의8 제1항 제3호).</li>
+    <li><strong>이전 근거</strong>: Firebase Analytics, Google Forms와 문의 메일(Cloudflare, Gmail, Amazon Web Services)의 국외 처리는 서비스 제공과 문의 응대를 위한 처리 위탁·보관으로, 본 방침에 공개하여 알립니다(개인정보 보호법 제28조의8 제1항 제3호).</li>
     <li><strong>거부 방법 및 효과</strong>: 설문·이메일은 보내지 않으면 전송되지 않으며, 광고의 맞춤 설정은 4의 방법으로 바꿀 수 있습니다. 그 밖의 자동 전송은 앱 안에 끄는 메뉴가 없어 앱을 삭제하면 중단됩니다.</li>
     <li>Google의 연락처: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에 안내된 문의 경로</li>
+    <li>Cloudflare의 연락처: <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a></li>
+    <li>Amazon Web Services의 연락처: Amazon Web Services, Inc., 410 Terry Avenue North, Seattle, WA 98109-5210, ATTN: AWS Legal</li>
   </ul>
 
   <p><strong>Firebase Analytics 국외 이전 상세</strong></p>
@@ -197,7 +203,7 @@
     <tr><th>시행일</th><th>개정 내용</th></tr>
     <tr><td>2026-06-14</td><td>최초 제정</td></tr>
     <tr><td>2026-12-27</td><td>Firebase Analytics 도입 (서비스 이용 통계 수집 항목 추가, 국외 이전 및 처리 위탁 고지 추가), iOS 추적 허용 요청 및 광고 식별자 이용 안내, ML Kit 진단 정보·설문·이메일·백업 파일 고지, 권한 안내 보완</td></tr>
-    <tr><td>2027-01-05</td><td>학습 언어(영어·일본어·중국어) 선택과 읽기 입력 추가에 따른 저장 정보·백업 파일 항목 보완, 이용 통계에 학습 언어 구분 값 추가, 발음기호 조회 대상 명시, 새 버전 확인 항목 추가, 운영자 표시·이용자 권리와 행사 방법·안전성 확보 조치·고충처리 안내 추가, 파기 방법과 보유 기간 보완, 국외 이전·처리 위탁·외부 전송 대상 전체 정리</td></tr>
+    <tr><td>2027-01-05</td><td>학습 언어(영어·일본어·중국어) 선택과 읽기 입력 추가에 따른 저장 정보·백업 파일 항목 보완, 이용 통계에 학습 언어 구분 값 추가, 발음기호 조회 대상 명시, 새 버전 확인 항목 추가, 운영자 표시·이용자 권리와 행사 방법·안전성 확보 조치·고충처리 안내 추가, 파기 방법과 보유 기간 보완, 국외 이전·처리 위탁·외부 전송 대상 전체 정리, 문의 메일을 처리하는 사업자와 국가를 구체적으로 표시</td></tr>
   </table>
 
 </body>
