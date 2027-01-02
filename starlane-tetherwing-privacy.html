@@ -41,13 +41,13 @@
 <nav class="lang" aria-label="Language / 언어">
   <a href="#en" hreflang="en">English</a>
   <a href="#ko" hreflang="ko">한국어</a>
+
   <a href="/starlane-tetherwing-support">Support / 지원</a>
 </nav>
 
-<!-- ============================== ENGLISH ============================== -->
 <section id="en" lang="en">
 <h1>Starlane Tetherwing — Privacy Policy</h1>
-<p class="meta">Effective date: 2026-12-18</p>
+<p class="meta">Effective date: 2027-01-05</p>
 
 <h2 id="en-who">1. Who we are</h2>
 <p>This policy covers the mobile game <strong>Starlane Tetherwing</strong> for Android and iOS.</p>
@@ -75,19 +75,21 @@ The information described below is sent by the advertising, purchase and analyti
   <dt>What</dt><dd>
     <ul>
       <li>Device and app information</li>
-      <li>Advertising ID (Android advertising ID; on iOS, the advertising identifier). The app does not show Apple's App Tracking Transparency prompt.</li>
+      <li>Advertising ID. On Android, this is the Android advertising ID. On iOS, the app does not show Apple’s App Tracking Transparency prompt, so iOS returns all zeros in place of the advertising identifier.</li>
       <li>IP address (an approximate location may be estimated from it)</li>
       <li>Ad interactions (for example, ads shown and taps)</li>
       <li>Crash logs and diagnostics</li>
     </ul>
   </dd>
-  <dt>Why</dt><dd>To show ads and measure them.</dd>
+  <dt>Why</dt><dd>To show ads, including personalized ads, and measure them.</dd>
   <dt>Who receives it</dt><dd>Google</dd>
 </dl>
+<p>Ads may be personalized, which means Google may use information such as the Android advertising ID to choose them. Where Google's consent form is shown, your choice there applies. The app does not change ads by age (see section 8).</p>
+
 
 <h3 id="en-ump">3.2 Ad consent — Google User Messaging Platform (UMP)</h3>
 <dl>
-  <dt>When</dt><dd>When the app starts for the first time, and when you open "Privacy Choices" in Settings.</dd>
+  <dt>When</dt><dd>Each time the app starts, and when you open "Privacy Choices" in Settings. The consent form does not appear every time; the tool checks your consent status.</dd>
   <dt>What</dt><dd>Device and app information. Your consent choice is saved on your device.</dd>
   <dt>Why</dt><dd>To ask for and remember your ad choices where this is required.</dd>
   <dt>Who receives it</dt><dd>Google</dd>
@@ -95,12 +97,16 @@ The information described below is sent by the advertising, purchase and analyti
 
 <h3 id="en-purchase">3.3 Purchases — Google Play Billing (Android) and Apple StoreKit (iOS)</h3>
 <dl>
-  <dt>When</dt><dd>When you buy or restore "Remove Ads".</dd>
+  <dt>When</dt><dd>When you buy or restore "Remove Ads", and when the app checks your purchase status (for example, when the app starts).</dd>
   <dt>What</dt><dd>
     <ul>
       <li>The store handles the payment. Your card or payment details are not given to the app.</li>
-      <li>The app receives the product ID and the purchase status (on Android, also a purchase token; on iOS, the transaction status).</li>
+      <li>The app receives the price and currency of each product from the store, to show you the price and the purchase information for that currency.</li>
+
+      <li>The app receives the product ID and the purchase status from the store. On Android, it also receives a purchase token. On iOS, it also receives the transaction status and transaction information signed by the store.</li>
+      <li>The app does not send the purchase token or the signed transaction information to a server of ours. We do not run a server.</li>
       <li>The app checks the purchase on your device and keeps a record of "Remove Ads" on your device. We have no server that stores it.</li>
+
     </ul>
   </dd>
   <dt>Why</dt><dd>To confirm and restore your purchase.</dd>
@@ -118,8 +124,10 @@ The information described below is sent by the advertising, purchase and analyti
       <li>Approximate location (country or city level), estimated by Google from your IP address. The app does not use your device's location permission.</li>
       <li>Automatic events: first open, session start, time in the app, screen views (including ad screens), app and OS updates</li>
       <li>Automatic ad events, logged by the ads SDK in the app (<code>ad_query</code>, <code>ad_impression</code>, <code>ad_exposure</code>, <code>adunit_exposure</code>): that an ad was requested or shown and for how long, with an event number and screen information. Which of these are sent can depend on the device and operating system.</li>
-      <li>Automatic purchase event (<code>in_app_purchase</code>) when you buy "Remove Ads": product ID, product name, price, currency, quantity</li>
-      <li>Game events we define (for example, a run starting or ending, tutorial steps). These contain only IDs, counts and yes/no values — no name, email or free text.</li>
+      <li>Automatic purchase event (<code>in_app_purchase</code>) that may be created when you buy "Remove Ads": product ID, product name, price, currency, quantity</li>
+
+      <li>Game events we define (for example, a run starting or ending, tutorial steps, or buying "Remove Ads"). These contain only IDs, numbers (such as counts, times and the price of "Remove Ads") and yes/no values — no name, email or free text.</li>
+
     </ul>
   </dd>
   <dt>Why</dt><dd>Usage statistics, to improve the game's quality and balance.</dd>
@@ -128,28 +136,34 @@ The information described below is sent by the advertising, purchase and analyti
 </dl>
 
 <h3 id="en-email">3.5 If you email us</h3>
-<p>We receive your email address and your message, and use them only to answer you.</p>
+<p>We receive your email address and your message. If you include a store order number in a refund request, we receive that too. We use them only to answer you and handle your request (for example, to find the order in the store and refund it).</p>
 
 <h3 id="en-not">3.6 What the app does not use</h3>
 <p>No account or sign-in. The app does not use your microphone, camera, photos, contacts, or your device's location permission.</p>
 
 <h2 id="en-transfer">4. Where your information goes</h2>
-<p>Google and Apple may process the information above in the United States and other countries outside where you live.
-Emails you send us are handled by the operator in the Republic of Korea.</p>
+<p>Google and Apple may process the information above in the United States and other countries outside where you live.</p>
+<p>Emails you send us (your name, email address and message) are answered by the operator in the Republic of Korea and pass through servers run by these companies:</p>
+<ul>
+  <li><strong>Cloudflare, Inc.</strong> (United States and other countries): forwards your email to our mailbox when you send it. Retention follows Cloudflare's policy. Contact: <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a></li>
+  <li><strong>Google LLC</strong> (Gmail; United States and other countries): stores your email for the period in section 5. Contact: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Amazon Web Services</strong> (Australia): processes your email temporarily when we view your inquiry, without saving it to files or a database. Contact: Amazon Web Services, Inc., 410 Terry Avenue North, Seattle, WA 98109-5210, ATTN: AWS Legal</li>
+</ul>
+<p>These companies process your email on our behalf so that we can answer you (Article 28-8(1)3 of Korea's Personal Information Protection Act). If you do not want this, please do not email us. The game works the same, but we cannot answer you by email.</p>
 
 <h2 id="en-retention">5. How long it is kept</h2>
 <ul>
-  <li>Game progress, settings, your consent choices and the "Remove Ads" record are kept only on your device. They are deleted when you delete the app.</li>
+  <li>Game progress, settings, your consent choices and the "Remove Ads" record are kept on your device and are not sent to us. They are deleted from this device when you delete the app. On Android, the app is set not to be included in system backups. On iOS, if you back up your device, they may be included in the backup and may come back when you restore it.</li>
   <li>Gameplay stats (Firebase Analytics): 2 months.</li>
   <li>Ad and purchase information received by Google and Apple is kept under their own policies.</li>
-  <li>Emails to us: 3 years after we finish handling your inquiry (Korean e-commerce law requires us to keep records of consumer complaints and disputes for 3 years).</li>
+  <li>Emails to us: records of refund requests and refunds are kept for 5 years after we finish handling them, and other inquiries for 3 years after we finish handling them.</li>
 </ul>
 
 <h2 id="en-choices">6. Your choices</h2>
 <ul>
   <li><strong>Gameplay stats</strong> — Start screen → Settings (gear) → "Gameplay stats": turn on or off anytime.</li>
   <li><strong>Ad consent</strong> — Start screen → Settings → "Privacy Choices" opens Google's consent form again. This button appears only where the form is required.</li>
-  <li><strong>Advertising ID</strong> — You can reset or delete it, or limit its use, in your device's privacy or ads settings.</li>
+  <li><strong>Advertising ID</strong> — On Android, you can reset or delete it, or limit its use, in your device's privacy or ads settings. On iOS, it is already all zeros (see 3.1).</li>
   <li><strong>Delete the app</strong> — This deletes all game data kept on your device.</li>
 </ul>
 
@@ -161,6 +175,7 @@ You can withdraw consent at any time with the choices in section 6.</p>
 
 <h2 id="en-children">8. Children</h2>
 <p>This game is intended for people aged 13 and older. It is not directed at children under 13.</p>
+<p>The app does not ask your age, and does not request age information from the app store or your device. Ads and gameplay stats therefore work the same way for players of every age.</p>
 
 <h2 id="en-quebec">9. Person in charge of privacy (including Quebec)</h2>
 <dl>
@@ -168,16 +183,92 @@ You can withdraw consent at any time with the choices in section 6.</p>
   <dt>Contact</dt><dd>support@aristar.io</dd>
 </dl>
 
-<h2 id="en-changes">10. Changes to this policy</h2>
+<h2 id="en-countries">10. More information for some countries</h2>
+<p>This section adds to the sections above for players who live in these countries.</p>
+
+<h3 id="en-kr">10.1 South Korea</h3>
+<p><strong>Transfers outside Korea.</strong> The services in the app send information directly from your device over the internet to the companies below.</p>
+<div class="box">
+<p><strong>Ads and ad consent</strong></p>
+<dl>
+  <dt>Who receives it, and how to contact them</dt><dd>Google. Contact details are in <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google’s Privacy Policy</a>.</dd>
+  <dt>Country</dt><dd>The United States and other countries where Google processes information</dd>
+  <dt>When</dt><dd>When the app requests an ad, and each time the app starts (to check your consent status)</dd>
+  <dt>What</dt><dd>The items in 3.1 and 3.2</dd>
+  <dt>Why</dt><dd>To show and measure ads, including personalized ads, and to check your ad consent</dd>
+  <dt>How long</dt><dd>As set out in Google’s policy</dd>
+  <dt>How to refuse, and what happens</dt><dd>The app has no setting that turns off only this transfer. If you own "Remove Ads", the app stops requesting ads once it has confirmed this, but the consent check still runs each time the app starts. On Android, you can reset, delete or limit the advertising ID in your device settings. To stop the transfer completely, you need to stop using the app.</dd>
+</dl>
+</div>
+<div class="box">
+<p><strong>Gameplay stats (only if you agree)</strong></p>
+<dl>
+  <dt>Who receives it, and how to contact them</dt><dd>Google (Firebase / Google Analytics). Contact details are in <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google’s Privacy Policy</a>.</dd>
+  <dt>Country</dt><dd>The United States and other countries where Google processes information</dd>
+  <dt>When</dt><dd>While you play, after you agree</dd>
+  <dt>What</dt><dd>The items in 3.4</dd>
+  <dt>Why</dt><dd>Usage statistics, to improve the game’s quality and balance</dd>
+  <dt>How long</dt><dd>2 months</dd>
+  <dt>How to refuse, and what happens</dt><dd>Choose "Don’t Send" on the "Gameplay Stats" card, or turn it off in Settings. The game plays the same.</dd>
+</dl>
+</div>
+<div class="box">
+<p><strong>Purchases</strong></p>
+<dl>
+  <dt>Who receives it, and how to contact them</dt><dd>Google on Android, Apple on iOS. Contact details are in <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google’s Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple’s privacy information</a>.</dd>
+  <dt>Country</dt><dd>The United States and other countries where Google or Apple processes information</dd>
+  <dt>When</dt><dd>At the times in 3.3</dd>
+  <dt>What</dt><dd>The items in 3.3, and the payment details you give the store</dd>
+  <dt>Why</dt><dd>To pay for, confirm and restore purchases</dd>
+  <dt>How long</dt><dd>As set out in each company’s policy</dd>
+  <dt>How to refuse, and what happens</dt><dd>You can play without buying anything. The app has no setting that turns off the purchase check when it starts.</dd>
+</dl>
+</div>
+<p><strong>Players under 14.</strong> In Korea, consent from a legal guardian is needed to process the personal information of a child under 14 based on consent. This game is for people aged 13 and older, so some players may be 13. The app does not ask your age and has no feature to confirm a guardian’s consent. If you are under 14, please choose "Don’t Send" on the "Gameplay Stats" card unless your guardian agrees. Ads, including personalized ads, work the same way whatever your age, and choosing "Don’t Send" does not change them. A guardian can turn gameplay stats off at any time, and can email <a href="mailto:support@aristar.io">support@aristar.io</a> about their child’s information.</p>
+<p><strong>Help with privacy problems.</strong> You can contact the <a href="https://privacy.kisa.or.kr" rel="noopener noreferrer">Personal Information Infringement Report Center</a> (118 in Korea) or the <a href="https://www.kopico.go.kr" rel="noopener noreferrer">Personal Information Dispute Mediation Committee</a>.</p>
+
+<h3 id="en-uk">10.2 United Kingdom</h3>
+<ul>
+  <li><strong>Who is responsible</strong> — The operator in section 1, based in the Republic of Korea, decides how the information in this policy is used in the game.</li>
+  <li><strong>Ads</strong> — Google’s consent form asks for your choice. Whether ads are personalized depends on that choice. You can change it with "Privacy Choices" in Settings.</li>
+  <li><strong>Gameplay stats</strong> — Not sent where Google’s consent form is shown (see 3.4).</li>
+  <li><strong>Players under 18</strong> — The app does not ask your age, so it has no separate ad setting for players under 18. Everyone sees the same consent form.</li>
+  <li><strong>Your rights</strong> — You can ask for access to, correction of or deletion of your information, ask us to restrict its use, object to its use, ask for a copy you can take elsewhere, and withdraw consent. Some of these rights apply only in certain situations.</li>
+  <li><strong>Complaints</strong> — You can complain to the <a href="https://ico.org.uk/" rel="noopener noreferrer">Information Commissioner’s Office (ICO)</a>. You can also contact us first at <a href="mailto:support@aristar.io">support@aristar.io</a>.</li>
+</ul>
+
+<h3 id="en-us">10.3 United States</h3>
+<ul>
+  <li><strong>Personalized ads</strong> — Google may receive the information in 3.1 and use it for personalized ads. Some state laws may call this "selling" or "sharing" personal information, or "targeted advertising".</li>
+  <li><strong>Limiting it</strong> — On Android, you can reset, delete or limit the advertising ID in your device settings. On iOS, the advertising identifier is already all zeros (see 3.1). "Privacy Choices" appears in Settings only where Google’s tool requires it. The app has no other setting for turning off personalized ads.</li>
+  <li><strong>Age information</strong> — The app does not request an age range or age signal from the app store or operating system (see section 8).</li>
+  <li><strong>Your rights</strong> — Depending on your state, you may have the right to know about, correct or delete your personal information, and to opt out of some uses. You can email <a href="mailto:support@aristar.io">support@aristar.io</a> about information we hold, such as emails you sent us. We cannot turn off personalized ads on your device by email, because the game has no account or server of ours that would let us find your device. To limit them, use your device settings as described under "Limiting it". We will not treat you differently for asking.</li>
+  <li><strong>Parents</strong> — If you think a child under 13 has sent us personal information, email <a href="mailto:support@aristar.io">support@aristar.io</a>.</li>
+</ul>
+
+<h3 id="en-au">10.4 Australia</h3>
+<ul>
+  <li><strong>Access and correction</strong> — You can ask for access to or correction of your personal information by emailing <a href="mailto:support@aristar.io">support@aristar.io</a>.</li>
+  <li><strong>Complaints</strong> — Please email us first. We reply within 30 days. If you are not satisfied, you can contact the <a href="https://www.oaic.gov.au/" rel="noopener noreferrer">Office of the Australian Information Commissioner (OAIC)</a>.</li>
+  <li><strong>Overseas</strong> — Your information may go to Google and Apple in the United States and other countries. Section 4 explains how emails to us are handled.</li>
+</ul>
+
+<h3 id="en-nz">10.5 New Zealand</h3>
+<ul>
+  <li><strong>Access and correction</strong> — You can ask for access to or correction of your personal information by emailing <a href="mailto:support@aristar.io">support@aristar.io</a>.</li>
+  <li><strong>Complaints</strong> — You can contact the <a href="https://www.privacy.org.nz/" rel="noopener noreferrer">Office of the Privacy Commissioner</a>.</li>
+  <li><strong>Overseas</strong> — Your information may go to Google and Apple in the United States and other countries. Section 4 explains how emails to us are handled.</li>
+</ul>
+
+<h2 id="en-changes">11. Changes to this policy</h2>
 <p>When we change this policy, we will post the new version on this page and update the effective date. If a change is material, we will also tell you in the game when reasonably possible. Previous versions are available on request.</p>
 </section>
 
 <hr>
 
-<!-- ============================== 한국어 ============================== -->
 <section id="ko" lang="ko">
 <h1>Starlane Tetherwing — 개인정보처리방침</h1>
-<p class="meta">시행일: 2026-12-18</p>
+<p class="meta">시행일: 2027-01-05</p>
 
 <h2 id="ko-who">1. 운영자</h2>
 <p>이 방침은 안드로이드·iOS 모바일 게임 <strong>Starlane Tetherwing(스타레인 테더윙)</strong>에 적용됩니다.</p>
@@ -205,19 +296,21 @@ You can withdraw consent at any time with the choices in section 6.</p>
   <dt>항목</dt><dd>
     <ul>
       <li>기기·앱 정보</li>
-      <li>광고 ID(안드로이드 광고 ID, iOS 광고 식별자). 앱은 Apple의 앱 추적 투명성(ATT) 허락 창을 띄우지 않습니다.</li>
+      <li>광고 ID. 안드로이드에서는 안드로이드 광고 ID입니다. iOS에서는 앱이 Apple의 앱 추적 투명성(ATT) 허락 창을 띄우지 않으므로, iOS가 광고 식별자 대신 모두 0인 값을 줍니다.</li>
       <li>IP 주소(여기서 대략적인 위치가 추정될 수 있음)</li>
       <li>광고 상호작용(예: 광고 표시, 누름)</li>
       <li>비정상 종료 기록·진단 정보</li>
     </ul>
   </dd>
-  <dt>목적</dt><dd>광고 표시와 광고 측정</dd>
+  <dt>목적</dt><dd>광고 표시(맞춤 광고 포함)와 광고 측정</dd>
   <dt>받는 쪽</dt><dd>Google</dd>
 </dl>
+<p>광고는 맞춤 광고일 수 있습니다. Google이 안드로이드 광고 ID 같은 정보를 써서 보여 줄 광고를 고를 수 있다는 뜻입니다. Google의 동의 양식이 뜨는 지역에서는 그 양식에서 고른 대로 적용됩니다. 앱은 나이에 따라 광고를 다르게 하지 않습니다(8절).</p>
+
 
 <h3 id="ko-ump">3.2 광고 동의 — Google User Messaging Platform(UMP)</h3>
 <dl>
-  <dt>시점</dt><dd>앱을 처음 실행할 때, 설정에서 "개인정보"를 열 때</dd>
+  <dt>시점</dt><dd>앱을 켤 때마다, 그리고 설정에서 "개인정보"를 열 때. 앱을 켤 때마다 동의 창이 뜨는 것은 아니며, 동의 상태를 확인합니다.</dd>
   <dt>항목</dt><dd>기기·앱 정보. 고른 동의 내용은 기기에 저장됩니다.</dd>
   <dt>목적</dt><dd>동의가 필요한 지역에서 광고 선택을 묻고 기억하기</dd>
   <dt>받는 쪽</dt><dd>Google</dd>
@@ -225,12 +318,16 @@ You can withdraw consent at any time with the choices in section 6.</p>
 
 <h3 id="ko-purchase">3.3 구매 — Google Play 결제(안드로이드), Apple StoreKit(iOS)</h3>
 <dl>
-  <dt>시점</dt><dd>"광고 제거"를 사거나 복원할 때</dd>
+  <dt>시점</dt><dd>"광고 제거"를 사거나 복원할 때, 앱이 구매 상태를 확인할 때(예: 앱을 켤 때)</dd>
   <dt>항목</dt><dd>
     <ul>
       <li>결제는 스토어가 처리합니다. 카드·결제 정보는 앱에 오지 않습니다.</li>
-      <li>앱은 상품 ID와 구매 상태를 받습니다(안드로이드는 구매 토큰, iOS는 거래 상태도 받음).</li>
+      <li>앱은 상품의 가격과 통화를 스토어에서 받습니다. 가격과, 그 통화에 맞는 구매 안내를 보여 주는 데 씁니다.</li>
+
+      <li>앱은 상품 ID와 구매 상태를 스토어에서 받습니다. 안드로이드에서는 구매 토큰도 받습니다. iOS에서는 거래 상태와 스토어가 서명한 거래 정보도 받습니다.</li>
+      <li>앱은 구매 토큰과 서명된 거래 정보를 저희 서버로 보내지 않습니다. 저희가 운영하는 서버가 없습니다.</li>
       <li>앱은 구매를 기기 안에서 확인하고 "광고 제거" 기록을 기기에 둡니다. 이를 저장하는 저희 서버는 없습니다.</li>
+
     </ul>
   </dd>
   <dt>목적</dt><dd>구매 확인과 복원</dd>
@@ -248,8 +345,10 @@ You can withdraw consent at any time with the choices in section 6.</p>
       <li>대략적인 위치(나라·도시 수준) — Google이 IP 주소로 추정합니다. 앱은 기기의 위치 권한을 쓰지 않습니다.</li>
       <li>자동 이벤트: 첫 실행, 세션 시작, 앱 사용 시간, 화면 보기(광고 화면 포함), 앱·운영체제 업데이트</li>
       <li>앱 안 광고 SDK가 자동으로 남기는 광고 이벤트(<code>ad_query</code>, <code>ad_impression</code>, <code>ad_exposure</code>, <code>adunit_exposure</code>): 광고를 요청했거나 화면에 보였다는 사실과 보인 시간, 이벤트 번호, 화면 정보. 기기·운영체제에 따라 보내는 이벤트가 다를 수 있습니다.</li>
-      <li>"광고 제거"를 살 때 자동으로 생기는 구매 이벤트(<code>in_app_purchase</code>): 상품 ID, 상품 이름, 가격, 통화, 수량</li>
-      <li>저희가 정한 게임 이벤트(예: 판 시작·끝, 튜토리얼 단계). ID·수·예/아니요 값만 담고, 이름·이메일·자유 입력 글은 담지 않습니다.</li>
+      <li>"광고 제거"를 살 때 자동으로 생길 수 있는 구매 이벤트(<code>in_app_purchase</code>): 상품 ID, 상품 이름, 가격, 통화, 수량</li>
+
+      <li>저희가 정한 게임 이벤트(예: 판 시작·끝, 튜토리얼 단계, "광고 제거" 구매). ID·수(횟수, 시간, "광고 제거" 가격 등)·예/아니요 값만 담고, 이름·이메일·자유 입력 글은 담지 않습니다.</li>
+
     </ul>
   </dd>
   <dt>목적</dt><dd>앱 사용 통계, 게임 품질·밸런스 개선</dd>
@@ -258,28 +357,34 @@ You can withdraw consent at any time with the choices in section 6.</p>
 </dl>
 
 <h3 id="ko-email">3.5 이메일로 문의하실 때</h3>
-<p>보내 주신 이메일 주소와 내용을 받으며, 답변에만 씁니다.</p>
+<p>보내 주신 이메일 주소와 내용을 받습니다. 환불 문의에 스토어 주문 번호를 적어 주시면 그 번호도 받습니다. 받은 내용은 답변과 요청 처리(예: 스토어에서 주문을 찾아 환불하기)에만 씁니다.</p>
 
 <h3 id="ko-not">3.6 앱이 쓰지 않는 것</h3>
 <p>계정·로그인이 없습니다. 앱은 마이크, 카메라, 사진, 연락처, 기기의 위치 권한을 쓰지 않습니다.</p>
 
 <h2 id="ko-transfer">4. 국외 이전</h2>
-<p>Google과 Apple은 위 정보를 미국 등 이용자가 사는 나라 밖에서 처리할 수 있습니다.
-저희에게 보내신 이메일은 대한민국에 있는 운영자가 처리합니다.</p>
+<p>Google과 Apple은 위 정보를 미국 등 이용자가 사는 나라 밖에서 처리할 수 있습니다.</p>
+<p>저희에게 보내신 이메일(보낸 사람 이름, 이메일 주소, 내용)은 대한민국에 있는 운영자가 답변하며, 아래 회사의 서버를 거칩니다.</p>
+<ul>
+  <li><strong>Cloudflare, Inc.</strong>(미국 등): 메일을 보내실 때 운영자 메일함으로 전달합니다. 보관 기간은 Cloudflare 정책에 따릅니다. 연락처: <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a></li>
+  <li><strong>Google LLC</strong>(Gmail, 미국 등): 메일을 보관합니다. 보관 기간은 5절과 같습니다. 연락처: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에 안내된 문의 경로</li>
+  <li><strong>Amazon Web Services</strong>(호주): 운영자가 문의를 조회할 때 일시적으로 처리하며 파일이나 데이터베이스에 저장하지 않습니다. 연락처: Amazon Web Services, Inc., 410 Terry Avenue North, Seattle, WA 98109-5210, ATTN: AWS Legal</li>
+</ul>
+<p>이 처리는 문의 응대를 위한 처리 위탁·보관입니다(개인정보 보호법 제28조의8 제1항 제3호). 원하지 않으시면 이메일을 보내지 않으시면 되며, 게임 이용에는 영향이 없습니다. 다만 이메일 문의에 대한 답변은 받으실 수 없습니다.</p>
 
 <h2 id="ko-retention">5. 보관 기간</h2>
 <ul>
-  <li>게임 진행 상황, 설정, 동의 선택, "광고 제거" 기록은 기기 안에만 있으며, 앱을 지우면 사라집니다.</li>
+  <li>게임 진행 상황, 설정, 동의 선택, "광고 제거" 기록은 기기에 저장되며 저희에게 오지 않습니다. 앱을 지우면 이 기기에서 지워집니다. 안드로이드에서는 앱이 시스템 백업에 들어가지 않도록 설정되어 있습니다. iOS에서는 기기를 백업하면 이 기록이 백업에 들어갈 수 있고, 백업을 복원하면 되살아날 수 있습니다.</li>
   <li>게임 개선용 통계(Firebase 애널리틱스): 2개월</li>
   <li>Google과 Apple이 받은 광고·구매 정보는 각 회사의 방침에 따라 보관됩니다.</li>
-  <li>저희에게 보내신 이메일: 문의 처리를 마친 뒤 3년(전자상거래법: 소비자 불만·분쟁 처리 기록 3년)</li>
+  <li>저희에게 보내신 이메일: 환불을 요청하거나 처리한 기록은 처리를 마친 뒤 5년, 그 밖의 문의는 처리를 마친 뒤 3년</li>
 </ul>
 
 <h2 id="ko-choices">6. 선택 방법</h2>
 <ul>
   <li><strong>게임 개선용 통계</strong> — 시작 화면 → 설정(톱니바퀴) → "게임 개선용 통계" 줄에서 언제든 켜고 끌 수 있습니다.</li>
   <li><strong>광고 동의</strong> — 시작 화면 → 설정 → "개인정보" 버튼으로 Google 동의 양식을 다시 엽니다. 이 버튼은 양식이 필요한 지역에서만 보입니다.</li>
-  <li><strong>광고 ID</strong> — 기기의 개인정보·광고 설정에서 재설정·삭제하거나 사용을 제한할 수 있습니다.</li>
+  <li><strong>광고 ID</strong> — 안드로이드에서는 기기의 개인정보·광고 설정에서 재설정·삭제하거나 사용을 제한할 수 있습니다. iOS에서는 이미 모두 0입니다(3.1).</li>
   <li><strong>앱 삭제</strong> — 기기에 있는 게임 데이터가 모두 지워집니다.</li>
 </ul>
 
@@ -291,6 +396,7 @@ You can withdraw consent at any time with the choices in section 6.</p>
 
 <h2 id="ko-children">8. 어린이</h2>
 <p>이 게임은 13세 이상을 위한 게임이며, 13세 미만 어린이를 대상으로 하지 않습니다.</p>
+<p>앱은 나이를 묻지 않으며, 앱 스토어나 기기에 나이 정보를 요청하지도 않습니다. 그래서 광고와 게임 개선용 통계는 이용자의 나이와 상관없이 같은 방식으로 동작합니다.</p>
 
 <h2 id="ko-quebec">9. 개인정보 보호책임자 (퀘벡 포함)</h2>
 <dl>
@@ -298,7 +404,84 @@ You can withdraw consent at any time with the choices in section 6.</p>
   <dt>연락처</dt><dd>support@aristar.io</dd>
 </dl>
 
-<h2 id="ko-changes">10. 방침의 변경</h2>
+<h2 id="ko-countries">10. 일부 나라 이용자를 위한 안내</h2>
+<p>아래 나라에 사는 이용자에게 위 내용에 더해 알려 드립니다.</p>
+
+<h3 id="ko-kr">10.1 대한민국</h3>
+<p><strong>국외 이전.</strong> 앱에 들어 있는 서비스가 이용자의 기기에서 아래 회사로 인터넷을 통해 정보를 직접 보냅니다.</p>
+<div class="box">
+<p><strong>광고와 광고 동의</strong></p>
+<dl>
+  <dt>이전받는 자와 연락처</dt><dd>Google. 연락 방법은 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 개인정보처리방침</a>에 있습니다.</dd>
+  <dt>이전되는 국가</dt><dd>미국 등 Google이 정보를 처리하는 나라</dd>
+  <dt>이전 시기</dt><dd>앱이 광고를 요청할 때, 앱을 켤 때마다(동의 상태 확인)</dd>
+  <dt>이전 항목</dt><dd>3.1과 3.2에 적은 항목</dd>
+  <dt>이용 목적</dt><dd>광고 표시(맞춤 광고 포함)와 측정, 광고 동의 상태 확인</dd>
+  <dt>보유 기간</dt><dd>Google의 방침에 따름</dd>
+  <dt>거부 방법과 결과</dt><dd>이 이전만 끄는 설정은 앱에 없습니다. "광고 제거"를 샀으면 앱이 이를 확인한 뒤로는 광고를 요청하지 않지만, 동의 상태 확인은 앱을 켤 때마다 합니다. 안드로이드에서는 기기 설정에서 광고 ID를 재설정·삭제하거나 사용을 제한할 수 있습니다. 이전을 완전히 멈추려면 앱을 쓰지 않아야 합니다.</dd>
+</dl>
+</div>
+<div class="box">
+<p><strong>게임 개선용 통계(동의한 경우에만)</strong></p>
+<dl>
+  <dt>이전받는 자와 연락처</dt><dd>Google(Firebase·Google 애널리틱스). 연락 방법은 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 개인정보처리방침</a>에 있습니다.</dd>
+  <dt>이전되는 국가</dt><dd>미국 등 Google이 정보를 처리하는 나라</dd>
+  <dt>이전 시기</dt><dd>동의한 뒤 게임을 하는 동안</dd>
+  <dt>이전 항목</dt><dd>3.4에 적은 항목</dd>
+  <dt>이용 목적</dt><dd>앱 사용 통계, 게임 품질·밸런스 개선</dd>
+  <dt>보유 기간</dt><dd>2개월</dd>
+  <dt>거부 방법과 결과</dt><dd>"게임 개선용 통계" 카드에서 "보내지 않기"를 고르거나 설정에서 끄면 됩니다. 게임은 똑같이 할 수 있습니다.</dd>
+</dl>
+</div>
+<div class="box">
+<p><strong>구매</strong></p>
+<dl>
+  <dt>이전받는 자와 연락처</dt><dd>안드로이드는 Google, iOS는 Apple. 연락 방법은 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 개인정보처리방침</a>과 <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple 개인정보 안내</a>에 있습니다.</dd>
+  <dt>이전되는 국가</dt><dd>미국 등 Google이나 Apple이 정보를 처리하는 나라</dd>
+  <dt>이전 시기</dt><dd>3.3에 적은 시점</dd>
+  <dt>이전 항목</dt><dd>3.3에 적은 항목과, 이용자가 스토어에 낸 결제 정보</dd>
+  <dt>이용 목적</dt><dd>결제, 구매 확인과 복원</dd>
+  <dt>보유 기간</dt><dd>각 회사의 방침에 따름</dd>
+  <dt>거부 방법과 결과</dt><dd>아무것도 사지 않아도 게임을 할 수 있습니다. 앱을 켤 때 하는 구매 확인을 끄는 설정은 없습니다.</dd>
+</dl>
+</div>
+<p><strong>만 14세 미만 이용자.</strong> 한국에서는 동의를 받아 만 14세 미만 아동의 개인정보를 처리하려면 법정대리인의 동의가 필요합니다. 이 게임은 13세 이상을 위한 것이라 만 13세 이용자가 있을 수 있습니다. 앱은 나이를 묻지 않으며, 법정대리인의 동의를 확인하는 기능이 없습니다. 만 14세 미만이면 법정대리인이 동의한 경우가 아니라면 "게임 개선용 통계" 카드에서 "보내지 않기"를 골라 주세요. 광고는 맞춤 광고를 포함해 나이와 상관없이 같은 방식으로 나오며, "보내지 않기"를 골라도 달라지지 않습니다. 법정대리인은 언제든 설정에서 통계를 끌 수 있고, 자녀의 정보에 대해 <a href="mailto:support@aristar.io">support@aristar.io</a>로 문의할 수 있습니다.</p>
+<p><strong>개인정보 문제에 대한 도움.</strong> <a href="https://privacy.kisa.or.kr" rel="noopener noreferrer">개인정보침해신고센터</a>(국번 없이 118)나 <a href="https://www.kopico.go.kr" rel="noopener noreferrer">개인정보분쟁조정위원회</a>에 문의할 수 있습니다.</p>
+
+<h3 id="ko-uk">10.2 영국</h3>
+<ul>
+  <li><strong>책임지는 쪽</strong> — 대한민국에 있는 1절의 운영자가 이 방침에 적은 정보를 게임에서 어떻게 쓸지 정합니다.</li>
+  <li><strong>광고</strong> — Google의 동의 양식이 선택을 묻습니다. 맞춤 광고인지는 그 선택에 따라 달라집니다. 설정의 "개인정보"에서 바꿀 수 있습니다.</li>
+  <li><strong>게임 개선용 통계</strong> — Google의 동의 양식이 뜨는 곳에서는 보내지 않습니다(3.4).</li>
+  <li><strong>18세 미만 이용자</strong> — 앱은 나이를 묻지 않으므로 18세 미만을 위한 별도의 광고 설정이 없습니다. 모두에게 같은 동의 양식이 나옵니다.</li>
+  <li><strong>이용자의 권리</strong> — 정보의 열람, 정정, 삭제, 이용 제한을 요청하고, 이용에 반대하고, 다른 곳으로 옮길 수 있는 사본을 요청하고, 동의를 철회할 수 있습니다. 일부 권리는 정해진 경우에만 적용됩니다.</li>
+  <li><strong>민원</strong> — <a href="https://ico.org.uk/" rel="noopener noreferrer">영국 정보위원회(ICO)</a>에 민원을 낼 수 있습니다. 먼저 <a href="mailto:support@aristar.io">support@aristar.io</a>로 저희에게 문의할 수도 있습니다.</li>
+</ul>
+
+<h3 id="ko-us">10.3 미국</h3>
+<ul>
+  <li><strong>맞춤 광고</strong> — Google은 3.1의 정보를 받아 맞춤 광고에 쓸 수 있습니다. 일부 주의 법은 이것을 개인정보의 "판매"나 "공유", 또는 "표적 광고"라고 부를 수 있습니다.</li>
+  <li><strong>제한하는 방법</strong> — 안드로이드에서는 기기 설정에서 광고 ID를 재설정·삭제하거나 사용을 제한할 수 있습니다. iOS에서는 광고 식별자가 이미 모두 0입니다(3.1). 설정의 "개인정보" 버튼은 Google의 도구가 필요하다고 할 때만 보입니다. 맞춤 광고를 끄는 다른 설정은 앱에 없습니다.</li>
+  <li><strong>나이 정보</strong> — 앱은 앱 스토어나 운영체제에 연령대나 연령 신호를 요청하지 않습니다(8절).</li>
+  <li><strong>이용자의 권리</strong> — 사는 주에 따라 개인정보를 확인하고, 정정이나 삭제를 요청하고, 일부 이용을 거부할 권리가 있을 수 있습니다. 보내 주신 이메일처럼 저희가 가지고 있는 정보는 <a href="mailto:support@aristar.io">support@aristar.io</a>로 문의할 수 있습니다. 이메일로는 이용자 기기의 맞춤 광고를 꺼 드릴 수 없습니다. 게임에 계정이나 저희 서버가 없어 이용자의 기기를 찾을 수 없기 때문입니다. 제한하려면 위 "제한하는 방법"에 적은 기기 설정을 이용해 주세요. 요청했다는 이유로 다르게 대하지 않습니다.</li>
+  <li><strong>부모님께</strong> — 13세 미만 어린이가 저희에게 개인정보를 보낸 것 같으면 <a href="mailto:support@aristar.io">support@aristar.io</a>로 알려 주세요.</li>
+</ul>
+
+<h3 id="ko-au">10.4 호주</h3>
+<ul>
+  <li><strong>열람과 정정</strong> — <a href="mailto:support@aristar.io">support@aristar.io</a>로 개인정보의 열람이나 정정을 요청할 수 있습니다.</li>
+  <li><strong>민원</strong> — 먼저 저희에게 이메일을 보내 주세요. 30일 안에 답변드립니다. 답변이 만족스럽지 않으면 <a href="https://www.oaic.gov.au/" rel="noopener noreferrer">호주 정보위원회(OAIC)</a>에 문의할 수 있습니다.</li>
+  <li><strong>국외</strong> — 정보가 미국 등 여러 나라의 Google과 Apple로 갈 수 있습니다. 저희에게 보내신 이메일을 어떻게 처리하는지는 4절에 적었습니다.</li>
+</ul>
+
+<h3 id="ko-nz">10.5 뉴질랜드</h3>
+<ul>
+  <li><strong>열람과 정정</strong> — <a href="mailto:support@aristar.io">support@aristar.io</a>로 개인정보의 열람이나 정정을 요청할 수 있습니다.</li>
+  <li><strong>민원</strong> — <a href="https://www.privacy.org.nz/" rel="noopener noreferrer">뉴질랜드 개인정보위원회</a>에 문의할 수 있습니다.</li>
+  <li><strong>국외</strong> — 정보가 미국 등 여러 나라의 Google과 Apple로 갈 수 있습니다. 저희에게 보내신 이메일을 어떻게 처리하는지는 4절에 적었습니다.</li>
+</ul>
+
+<h2 id="ko-changes">11. 방침의 변경</h2>
 <p>이 방침을 바꾸면 이 페이지에 새 판을 올리고 시행일을 고칩니다. 중요한 변경이면 가능한 경우 게임 안에서도 알려 드립니다. 이전 판은 요청하시면 보내 드립니다.</p>
 </section>
 
